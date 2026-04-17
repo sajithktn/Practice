@@ -1,0 +1,14 @@
+{
+  "users": [
+    { "id": 1, "name": "Sajith", "email": "sajith@gmail.com", "phone": "9876543210" },
+    { "id": 2, "name": "Rahul", "email": "rahul@gmail.com", "phone": "9876543211" },
+    { "id": 3, "name": "Anjali", "email": "anjali@gmail.com", "phone": "9876543212" },
+    { "id": 4, "name": "Arun", "email": "arun@gmail.com", "phone": "9876543213" },
+    { "id": 5, "name": "Meera", "email": "meera@gmail.com", "phone": "9876543214" },
+    { "id": 6, "name": "Kiran", "email": "kiran@gmail.com", "phone": "9876543215" },
+    { "id": 7, "name": "John", "email": "john@gmail.com", "phone": "9876543216" },
+    { "id": 8, "name": "Sara", "email": "sara@gmail.com", "phone": "9876543217" },
+    { "id": 9, "name": "David", "email": "david@gmail.com", "phone": "9876543218" },
+    { "id": 10, "name": "Nisha", "email": "nisha@gmail.com", "phone": "9876543219" }
+  ]
+}
